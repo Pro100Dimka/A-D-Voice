@@ -10,7 +10,7 @@ Version 1.2 dated 4 December 2026.
 - Country of operation: Ukraine.
 - Postal address for enquiries: 15 Heroiv Kosmosu Street, Kyiv, 03146, Ukraine.
 - Privacy and deletion enquiries: dmytro.andreiev.dev@gmail.com.
-- Official policy page: https://github.com/Pro100Dimka/karaoke_new_version/blob/main/docs/legal/privacy-policy.en.md.
+- Official policy page: https://github.com/Pro100Dimka/A-D-Voice/blob/main/docs/legal/privacy-policy.en.md.
 - Effective date: 27 November 2026.
 - Data protection contact: the Owner, dmytro.andreiev.dev@gmail.com.
 - No European Union representative has been appointed as of this version. Contacting the Owner does not replace appointing a representative when required by law.
@@ -201,6 +201,6 @@ The application is for a general audience and is not specifically directed to ch
 
 ## 12. Policy changes
 
-The current version is available at https://github.com/Pro100Dimka/karaoke_new_version/blob/main/docs/legal/privacy-policy.en.md and in the application. Material changes to purposes, data categories, recipients or processing conditions are communicated before implementation. Separate consent, where required, is requested before the relevant processing begins.
+The current version is available at https://github.com/Pro100Dimka/A-D-Voice/blob/main/docs/legal/privacy-policy.en.md and in the application. Material changes to purposes, data categories, recipients or processing conditions are communicated before implementation. Separate consent, where required, is requested before the relevant processing begins.
 
 A new policy version does not automatically constitute consent to all new operations.

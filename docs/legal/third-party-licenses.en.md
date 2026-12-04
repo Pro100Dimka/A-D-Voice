@@ -5,7 +5,7 @@ A&D Voice uses FFmpeg and FFprobe as separate command-line programs, distributed
 The application's proprietary terms do not restrict the rights granted by these licenses. You may use, study, modify and redistribute these components under their applicable licenses. They are provided without warranty to the extent permitted by their licenses and applicable law; this does not remove mandatory consumer rights concerning A&D Voice.
 
 Complete corresponding source for the programs supplied with this application, including dependencies, patches and build instructions, is distributed alongside the installer:
-https://github.com/Pro100Dimka/karaoke_new_version/blob/main/vendor/ffmpeg/FFmpeg-8.1.2-advoice1-corresponding-source.zip?raw=true
+https://github.com/Pro100Dimka/A-D-Voice/blob/main/vendor/ffmpeg/FFmpeg-8.1.2-advoice1-corresponding-source.zip?raw=true
 
 The installation also includes the same complete source archive, version, build information, checksums, license texts and third-party notices in resources/docs/third-party/ffmpeg. These source files can be read offline. The separate source download requires neither a purchase nor an account.
 

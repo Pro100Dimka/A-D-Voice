@@ -12,7 +12,7 @@ Version 1.3 dated 4 December 2026.
 - Country of operation: Ukraine.
 - Postal address for legal correspondence: 15 Heroiv Kosmosu Street, Kyiv, 03146, Ukraine.
 - Support and terms enquiries: dmytro.andreiev.dev@gmail.com.
-- Official application and documents page: https://github.com/Pro100Dimka/karaoke_new_version.
+- Official application and documents page: https://github.com/Pro100Dimka/A-D-Voice.
 - Effective date: 4 December 2026.
 
 1.3. A&D Voice supports a music library, karaoke preparation, lyrics and note editing, playback, recording and performance processing, and available collaborative features in online rooms. Features depend on the installed version and the description of the product provided.
@@ -139,7 +139,7 @@ Version 1.3 dated 4 December 2026.
 
 ## 10. Changes and enquiries
 
-10.1. The current version is published at https://github.com/Pro100Dimka/karaoke_new_version/blob/main/docs/legal/terms-of-use.en.md and available in the application. Each version states its version number and effective date.
+10.1. The current version is published at https://github.com/Pro100Dimka/A-D-Voice/blob/main/docs/legal/terms-of-use.en.md and available in the application. Each version states its version number and effective date.
 
 10.2. Material changes are notified before taking effect. New acceptance or separate consent is requested when required. Changes do not retroactively affect existing user claims.
 
@@ -147,4 +147,4 @@ Version 1.3 dated 4 December 2026.
 
 10.4. These terms are governed by Ukrainian law. This choice does not deprive consumers of mandatory protection that would apply without a choice of law, including applicable rules of their habitual residence. Disputes are heard by courts competent under applicable jurisdiction rules; consumers are not required to use Ukrainian courts exclusively.
 
-10.5. The Privacy Policy is published separately at https://github.com/Pro100Dimka/karaoke_new_version/blob/main/docs/legal/privacy-policy.en.md. Accepting these terms is not blanket consent to all personal-data processing.
+10.5. The Privacy Policy is published separately at https://github.com/Pro100Dimka/A-D-Voice/blob/main/docs/legal/privacy-policy.en.md. Accepting these terms is not blanket consent to all personal-data processing.
