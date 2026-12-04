@@ -1,6 +1,6 @@
 # A&D Voice Terms of Use
 
-Version 1.3 dated 4 December 2026.
+Version 1.4 dated 4 December 2026.
 
 ## 1. Owner and scope
 
@@ -56,6 +56,8 @@ Version 1.3 dated 4 December 2026.
 3.7. Reports of suspected infringement may be sent to dmytro.andreiev.dev@gmail.com with a description and location of the material, the claimed rights and contact information. The Owner reviews reports and acts within the Owner's capabilities and legal obligations.
 
 3.8. Users are independently responsible for the musical works, lyrics, sound recordings and recordings they select, having the necessary rights or another lawful basis, obtaining required permissions and complying with the conditions of use. To the extent provided by applicable law, users are liable for infringements of copyright and related rights resulting from their own actions, including when uploading, processing, publicly performing, publishing, exporting or sharing material in rooms. This provision does not replace rights holders' permission, impose obligations on them or release the Owner from the Owner's own legal obligations or liability.
+
+3.9. During installation the user accepts the unified document once, confirms lawful grounds to use and process imported materials and the right to share projects with room participants. Separate confirmations are not requested for each song or project revision. Optional transfers of the user’s own data are selected on that screen and can be withdrawn in the unified document from Settings. Acceptance does not grant a music licence or replace other people’s permissions.
 
 ## 4. Automated processing quality
 

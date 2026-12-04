@@ -1,6 +1,6 @@
 # A&D Voice Privacy Policy
 
-Version 1.2 dated 4 December 2026.
+Version 1.3 dated 4 December 2026.
 
 ## 1. Who is responsible
 
@@ -73,21 +73,21 @@ For users whose data processing is subject to the GDPR, the following legal base
 
 The diagnostics notice version, time and consent status are recorded locally. Withdrawal stops future uploads and clears the device queue; previously received server records are erased under sections 7 and 9. Accepting the terms is not blanket consent. Legitimate interest does not remove the right to object; the Owner considers necessity and proportionality for each retention request.
 
-### 4.1. Separate transfer choices and evidence
+### 4.1. Unified document and transfer choices
 
-Before profile and room access, remote processing or optional diagnostics, the current client asks for a separate, explicit choice for that purpose in Settings > Advanced > Privacy and online account. The notice identifies the Owner in Ukraine, the Oracle relay in Frankfurt and the processing PC in Ukraine, describes the selected data and recipients, and warns of the absence of an EU adequacy decision and an unconfirmed applicable Article 46 safeguard for the return to Ukraine. It describes risks to enforceability of rights, public authority access and obtaining redress. This concerns Article 49(1)(a), independently of the Article 6 basis for processing. Accepting the terms alone does not enable these transfers.
+During installation the unified document provides separate choices for profile/rooms, remote processing and optional diagnostics. One explicit acceptance covers only the selected transfers of the user’s own data under GDPR Article 49(1)(a), where applicable. Purposes can be excluded on that screen without preventing local installation. The document identifies the owner in Ukraine, Oracle in Frankfurt and the processing PC in Ukraine, data, recipients, the absence of adequacy and unconfirmed Article 46 safeguards, government-access and rights-enforcement risks. Article 6 grounds are assessed separately. Change or withdraw choices in the unified document from Settings.
 
 Refusal leaves local functions available. Withdrawal stops the corresponding online function without deleting the account or local library. New operations are rejected, active transfers are cancelled and processing is stopped through existing cancellation and worker heartbeat mechanisms. Withdrawing profile and room permission also withdraws processing and diagnostics and leaves the room. If the server is unavailable, the device disables its transfers immediately and displays the pending server withdrawal; remote work may continue until that request reaches the server. While open, the app retries every 30 seconds. Prior lawful processing is unaffected; deletion remains a separate action.
 
 The server keeps purpose, decision, notice version and hash, server timestamp and derived participant identifier. The canonical notice is preserved separately. Active evidence is retained while the choice applies; superseded receipts are removed after 365 days, subject to hourly cleanup. Minimal current choice state remains until account deletion. Local records also contain the server origin, decision time and pending synchronization status. Deleting the account removes the associated consent receipts and file declarations.
 
-Before a file operation, the uploader declares whether the sources, lyrics, metadata and results contain only their own personal data, no personal data, or other people's data. The third option requires selecting previously obtained documentary permission evidence, including the disclosed transfer to Ukraine. Only its SHA-256 hash is recorded, not the document. Keep the original. The app does not verify that it is legally sufficient or that the declaration matches every person in the material. A copyright licence alone does not establish personal-data consent. Each affected person and any required legal guardian needs an appropriate basis; the uploader's consent is not theirs. File authorization lasts 24 hours and is invalidated by withdrawal; declaration records are cleaned up seven days after expiry.
-
-You can explicitly remember “Only my personal data” or “No personal data” for future songs, projects and recordings. The mode covers all listed parts of the operation until changed in settings; change it before sending other people’s data. It does not enable transfers or replace separate consent. For unchanged materials, the app may reuse a locally saved answer, including a hash of permission evidence for others, for up to 24 hours from the original confirmation. Document contents and its path are not stored in this record. Each operation still receives a separate server authorization. Changing the mode or withdrawing clears local answers; they do not apply after a server or notice-version change. Local storage holds at most 256 answers. Explicit error reports require a separate choice each time.
+After acceptance, file transfers do not open further dialogs. Every operation receives its own server declaration referencing the SHA-256 of the accepted general sender statement. It covers sources, texts, metadata and results, may include other people’s data, and is not evidence of their consent. The sender must obtain and retain necessary permissions or have another applicable basis. Neither the document nor originals of third-party permissions are uploaded; the app does not verify their existence or sufficiency. Music licences do not replace personal-data processing grounds. Previously explicit own-data or nonpersonal modes remain until changed; accepting a new unified statement resets them. Authorisation lasts 24 hours, ends on withdrawal, and server declarations are cleaned up seven days after expiry.
 
 The supported administrative diagnostic export requires one participant, a support or incident-investigation purpose and current diagnostic consent. It excludes other participants, older unconsented records and raw message text. Export audit records and managed exports are retained for seven days; account deletion also removes its managed exports. The Owner retains server administration, including root/SSH powers; these application restrictions do not technically prevent an administrator from making an independent copy. Such access requires its own justified scope and handling, and is not authorized by another person's consent.
 
 These controls do not by themselves establish that consent is freely given in every commercial offering, verify a child's legal guardian or close the legal assessment of all international transfers.
+
+The unified acceptance receipt remains in the application folder until profile deletion: language, time, version, document SHA-256 and selected purposes. Permission state is stored separately to enforce withdrawals and synchronise with the server. Silent updates neither create consent nor restore withdrawals. Rights-holder notices follow the published complaints procedure; contacts and evidence are not published automatically.
 
 ## 5. Recipients
 
@@ -144,10 +144,12 @@ The Owner remains responsible for processing in Ukraine and compliance with appl
 | Minimal revoked-credential records | While the relevant credentials remain supported and preventing their reuse remains necessary; service closure or ending support for that format ends this basis. Records contain no deleted profile, audio or files |
 | Server backups of user data | Not created in the current configuration; code rollback copies contain no user databases, files or logs |
 | Detailed processing-computer logs | Stored separately per owner, until account deletion or 24 hours of owner inactivity; limited to 8 MiB per owner |
+| Copyright complaints | Full records: ordinarily 90 days after closure; minimal notice and decision record: six months after the decision for review; necessary information for an ongoing dispute or obligation: until the relevant basis ends |
 
 Temporary-file expiry does not guarantee deletion at the exact second: it depends on cleanup services. The Owner must keep them running and address retention failures.
 
 Where law requires longer retention of specific information, only the necessary information is kept for the applicable period. Server deletion does not delete participant-held copies.
+
 
 ## 8. User choices and settings
 

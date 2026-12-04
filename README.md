@@ -6,9 +6,11 @@ This public repository contains installers, release notes, legal documents and c
 
 This catalogue started with A&D Voice 1.1.53. Releases from the former source repository are not included. See the release description for changes, verified checksums and known limitations.
 
-Current security release: [A&D Voice 1.1.54](https://github.com/Pro100Dimka/A-D-Voice/releases/tag/v1.1.54).
+[Release notes for A&D Voice 1.1.55](docs/releases/v1.1.55.md).
 
 ## Documents
+
+The installer presents the unified agreement and saves the selected permissions. Read the copyright complaint procedure in [English](docs/legal/copyright-complaints.en.md), [українською](docs/legal/copyright-complaints.uk.md) or [по-русски](docs/legal/copyright-complaints.ru.md).
 
 | Language | Terms | Privacy | Third-party licences |
 | --- | --- | --- | --- |
