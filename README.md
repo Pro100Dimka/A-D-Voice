@@ -4,7 +4,9 @@
 
 This public repository contains installers, release notes, legal documents and corresponding FFmpeg sources. Application development and its source history are maintained separately. Release tags here identify public release material, not the application source tree.
 
-This catalogue starts with A&D Voice 1.1.53. Historical installers are not included. See the release description for changes, verified checksums and known limitations.
+This catalogue started with A&D Voice 1.1.53. Releases from the former source repository are not included. See the release description for changes, verified checksums and known limitations.
+
+Current security release: [A&D Voice 1.1.54](https://github.com/Pro100Dimka/A-D-Voice/releases/tag/v1.1.54).
 
 ## Documents
 
