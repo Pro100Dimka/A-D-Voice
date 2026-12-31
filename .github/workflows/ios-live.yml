@@ -28,7 +28,7 @@ jobs:
           python3 - "$RUNNER_TEMP/app.tar.gz" <<'PY'
           import os, sys, tarfile
           with tarfile.open(sys.argv[1]) as archive:
-              if not archive.next().name.endswith(os.environ['REVISION'][:7]):
+              if archive.pax_headers.get('comment') != os.environ['REVISION']:
                   raise SystemExit('Unexpected source revision')
           PY
           tar xzf "$RUNNER_TEMP/app.tar.gz" --strip-components 1
