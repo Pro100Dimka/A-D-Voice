@@ -12,7 +12,7 @@ jobs:
   iphone:
     if: github.ref == 'refs/heads/main' && github.actor == github.repository_owner
     environment: ios-live
-    runs-on: macos-15
+    runs-on: macos-15-intel
     timeout-minutes: 35
     env:
       REVISION: ${{ inputs.revision }}
